@@ -51,9 +51,11 @@ Azan: amuba053@uottawa.ca
 # Initial plans for first release.
 **(What will be delivered at the end of the first semester, what at the end of the second one?)**<br/>
 Based on the software activities required for building the autonomous snowplow, the following activities are feasible for completion at the end of the first semester : <br/>
-* Object detection/classification + Behaviour tree: <br />
-  * This involves using machine learning to make the robot do different actions based on if obstacles are present or not <br/>
-* 
+* Object detection/classification + Behavior tree: <br />
+  * The team shall utilize machine learning to identify objects. Using the information from the machine learning model, when an object is identified or multiple objects are identified, we shall use a behavior tree to decide what actions are performed in those different situations.<br/>
+* Sensor Integration 
+  * Programs that read the information provided by sensors built with the snowplow shall be implemented.
+
 
 </br>
 </br>
