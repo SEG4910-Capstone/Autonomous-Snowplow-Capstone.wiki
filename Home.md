@@ -54,8 +54,9 @@ Based on the software activities required for building the autonomous snowplow, 
 * Object detection/classification + Behavior tree: <br />
   * The team shall utilize machine learning to identify objects. Using the information from the machine learning model, when an object is identified or multiple objects are identified, we shall use a behavior tree to decide what actions are performed in those different situations.<br/>
 * Sensor Integration 
-  * Programs that read the information provided by sensors built with the snowplow shall be implemented.
-
+  * Programs that read the information provided by sensors built with the snowplow shall be implemented.<br/>
+* Wheel controller
+  * The program required to control the motors for the wheels shall be implemented by the end of the semester
 
 </br>
 </br>
