@@ -50,11 +50,10 @@ Azan: amuba053@uottawa.ca
 
 # Initial plans for first release.
 **(What will be delivered at the end of the first semester, what at the end of the second one?)**<br/>
-Based on the software activities required for building the autonomous snowplow, the following activities are feasible for completion at the end of the first semester:
-
+Based on the software activities required for building the autonomous snowplow, the following activities are feasible for completion at the end of the first semester : <br/>
+* Object detection/classification + Behaviour tree: <br />
+  * This involves using machine learning to make the robot do different actions based on if obstacles are present or not <br/>
 * 
 
-
-By 
 </br>
 </br>
