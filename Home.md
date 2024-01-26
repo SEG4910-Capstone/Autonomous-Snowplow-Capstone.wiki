@@ -49,14 +49,18 @@ Azan: amuba053@uottawa.ca
 <br/>
 
 # Initial plans for first release.
-**(What will be delivered at the end of the first semester, what at the end of the second one?)**<br/>
-Based on the software activities required for building the autonomous snowplow, the following activities are feasible for completion at the end of the first semester : <br/>
+**Based on the software activities required for building the autonomous snowplow, the following activities are feasible for completion at the end of the first semester :** <br/>
 * Object detection/classification + Behavior tree: <br />
   * The team shall utilize machine learning to identify objects. Using the information from the machine learning model, when an object is identified or multiple objects are identified, we shall use a behavior tree to decide what actions are performed in those different situations.<br/>
 * Sensor Integration 
   * Programs that read the information provided by sensors built with the snowplow shall be implemented.<br/>
 * Wheel controller
-  * The program required to control the motors for the wheels shall be implemented by the end of the semester
+  * The program required to control the motors for the wheels shall be implemented by the end of the semester<br/>
+<br/>
+
+**The following is anticipated to be done in the second release:**
+* Plow controller
+* Goal setting & path planning 
 
 </br>
 </br>
