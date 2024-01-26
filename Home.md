@@ -3,8 +3,8 @@
 # Outline
 **The outline goes here (look at the doc in the pinned message on discord. it has a good outline to base it off. i will be using that to fill
 the section on the first and second release**
-</br>
-</br>
+<br/>
+<br/>
 
 # Team members current and future roles
 Sam: sokak074@uottawa.ca
@@ -24,32 +24,36 @@ Hershien: helam038@uottawa.ca
 
 Azan: amuba053@uottawa.ca
 300175847
-</br>
-</br>
+<br/>
+<br/>
 
 # Objectives (Benefit to customer, key things to accomplish, criteria for success)
 **objectives go here**
 
-</br>
-</br>
+<br/>
+<br/>
 
 # Expected architecture
 **Arch goes here**
-</br>
-</br>
+<br/>
+<br/>
 
 # Anticipated risks (engineering challenges)
 **Risks**
-</br>
-</br>
+<br/>
+<br/>
 
 # Legal and social issues
 **Legal issues and stuff**
-</br>
-</br>
+<br/>
+<br/>
 
 # Initial plans for first release.
-**(What will be delivered at the end of the first semester, what at the end of the second one?)**
+**(What will be delivered at the end of the first semester, what at the end of the second one?)**<br/>
+Based on the software activities required for building the autonomous snowplow, the following activities are feasible for completion at the end of the first semester:
+
+* 
+
 
 By 
 </br>
