@@ -1,7 +1,8 @@
 # Welcome to the Autonomous-Snowplow-Capstone wiki!
 
 # Outline
-**The outline goes here**
+**The outline goes here (look at the doc in the pinned message on discord. it has a good outline to base it off. i will be using that to fill
+the section on the first and second release**
 </br>
 </br>
 
@@ -49,5 +50,7 @@ Azan: amuba053@uottawa.ca
 
 # Initial plans for first release.
 **(What will be delivered at the end of the first semester, what at the end of the second one?)**
+
+By 
 </br>
 </br>
