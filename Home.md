@@ -61,6 +61,5 @@ Azan: amuba053@uottawa.ca
 **The following is anticipated to be done in the second release:**
 * Plow controller
 * snow plow goal setting & path planning 
-
 </br>
 </br>
