@@ -30,59 +30,59 @@ Azan: amuba053@uottawa.ca
 # Objectives (Benefit to customer, key things to accomplish, criteria for success)
 
 **Benefit to Customer:**
-Enhanced Efficiency:
+- _Enhanced Efficiency:_
   - Automate snow removal process, reducing manual effort and time.
   - Ensure timely and efficient clearing of snow-covered areas.
-Improved Safety:
+- _Improved Safety:_
   - Minimize risks associated with manual snowplow operation.
   - Implement advanced object detection and avoidance mechanisms.
   - Enhance overall safety for pedestrians and property.
 
-_Key Things to Accomplish:_
-_Autonomy Related Projects:_
-Object Detection/Classification + Behaviour Tree:
+**Key Things to Accomplish:**
+**Autonomy Related Projects:**
+- _Object Detection/Classification + Behaviour Tree:_
   - Develop robust object detection and classification algorithms.
   - Implement effective behaviour trees for decision-making.
   - Ensure accurate identification and response to obstacles.
 
-Sensor Integration:
+- _Sensor Integration:_
   - Integrate sensor data seamlessly into the ROS framework.
   - Create a virtual environment reflecting real-world conditions.
   - Ensure reliability and accuracy of sensor readings.
 
-Goal Setting & Path Planning:
+- _Goal Setting & Path Planning:_
   - Develop algorithms for dynamic path planning.
   - Enable the snowplow to navigate efficiently around obstacles.
   - Implement reliable goal-setting mechanisms for destination selection.
 
-_Software <-> Hardware Projects:_
-Wheel Controller:
+**Software <-> Hardware Projects:**
+- _Wheel Controller:_
   - Design and implement a robust driver for wheel control.
   - Ensure smooth translation of commands from the software to hardware.
   - Guarantee precise movement and control of the snowplow.
 
 
-_Criteria for Success:_
-Functionality:
+**Criteria for Success:**
+- _Functionality:_
   - The autonomous snowplow should effectively detect and navigate around obstacles.
   - Object detection and classification algorithms should reliably identify various objects.
   - Path planning algorithms should successfully guide the snowplow to its destination.
 
-Reliability:
+- _Reliability:_
   - The system should operate reliably under various environmental conditions.
   - Sensor integration should provide accurate and consistent data.
   - Wheel control mechanisms should function smoothly without errors or malfunctions.
 
-Safety:
+- _Safety:_
   - The snowplow should prioritize safety by avoiding collisions and hazards.
   - Object detection and avoidance algorithms should respond promptly to obstacles.
 
-Usability:
+- _Usability:_
   - The user interface should be intuitive and easy to use.
   - Operators should be able to set goals and monitor the snowplow's progress efficiently.
   - Maintenance and troubleshooting procedures should be well-documented and accessible.
 
-Performance:
+- _Performance:_
   - The autonomous snowplow should demonstrate efficient snow removal capabilities.
   - Path planning algorithms should optimize routes for time and energy efficiency.
 <br/>
