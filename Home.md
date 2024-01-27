@@ -41,6 +41,7 @@ Azan: amuba053@uottawa.ca
 
 **Key Things to Accomplish:**
 <br>
+
 **Autonomy Related Projects:**
 - _Object Detection/Classification + Behaviour Tree:_
   - Develop robust object detection and classification algorithms.
