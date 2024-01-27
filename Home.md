@@ -83,7 +83,36 @@ the section on the first and second release**
 <br/>
 
 # Anticipated risks (engineering challenges)
-**Risks**
+### 1. **Environmental Variability:**
+   - There are many different types of snow conditions (wet, dry, icy, etc) which all need to be accounted for as it affects the effciency of the snow plow and how it operates.
+   - Extreme weather conditions (heavy snowfall, freezing rain, strong winds, sub-zero temperatures, etc) could affect the accuracy of the sensor and may damage the physical build of the snow plow, which means we need to ensure that our model is strong enough to withstand it.
+
+### 2. **Object Detection and Classification Difficulties:**
+   - The software engineering aspect will be comeplex as we will be developing algorithms that are capable of differentiating between static and moving obstacles, possibly in the midst of heavy snow weather.
+   - Introduces an extensive amount of variables that need to be accounted for when conducting testing for the product.
+
+### 3. **Software and Hardware Integration:**
+   - There will be challenges in integrating software algorithms with physical hardware components as our team has limited expertise in hardware/real-time systems.
+
+### 4. **Algorithmic Efficiency:**
+   - We will also need to be developing efficient algorithms that would map out the route to plow, which is optimized to complete its task in the shortest amount of time.
+   - This algorithm alone will require extensive testing to ensure it's following the expected route, and is able to follow the computations in inclement weather.
+
+### 5. **Safety and Collision Avoidance Systems:**
+   - We will also need to account for for unexpected scenarios, like pedestrian interference or unforeseen obstacles, which means we will need to implement some form of fail-safe mechanism to ensure everyone's safety.
+
+### 6. **Power Management and Energy Efficiency:**
+   - We need to ensure the snowplow has sufficient power for extended use, especially in severe weather conditions.
+   - Balancing the distribution of energy use between mobility, sensor operations, and computing demands.
+
+### 7. **Regulatory and Compliance Issues:**
+    - We need to ensure that we are adhering to regulations related to autonomous vehicles and public safety.
+    - Ensuring the system meets all required certifications and safety standards.
+
+### 8. **Testing and Validation:**
+    - Conducting comprehensive testing in real-world scenarios to validate the functionality and reliability of the system will be difficult considering the wide range of situtations the snow plow can be used in.
+    - Developing a rigorous quality assurance process to identify and fix issues before deployment will be difficult as it will need to be integrated with the hardware as well.
+
 <br/>
 <br/>
 
