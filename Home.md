@@ -30,6 +30,7 @@ Azan: amuba053@uottawa.ca
 # Objectives (Benefit to customer, key things to accomplish, criteria for success)
 
 **Benefit to Customer:**
+<br>
 - _Enhanced Efficiency:_
   - Automate snow removal process, reducing manual effort and time.
   - Ensure timely and efficient clearing of snow-covered areas.
@@ -39,6 +40,7 @@ Azan: amuba053@uottawa.ca
   - Enhance overall safety for pedestrians and property.
 
 **Key Things to Accomplish:**
+<br>
 **Autonomy Related Projects:**
 - _Object Detection/Classification + Behaviour Tree:_
   - Develop robust object detection and classification algorithms.
