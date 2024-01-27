@@ -1,7 +1,7 @@
 # Welcome to the Autonomous-Snowplow-Capstone wiki!
 
 # Outline
-This capstone will be working towards an autonomous snowplow vehicle being developed by the UOttawa Autonomous Vehicle Team. The capstone will focus mainly on the autonomy aspects of the whole system with some involvement in the software/hardware communication interface through drivers. To accomplish autonomous capabilities, Robot Operating System (ROS) will be used to collect information from sensors, run simulations, and eventually, drive the vehicle.  
+This capstone will be working towards an autonomous snowplow vehicle being developed by the UOttawa Autonomous Vehicle Team. It focus mainly on the autonomy aspects of the whole system with some involvement in the software/hardware communication interface through drivers. Some aspects of software development relating to autonomy include: object detection, localization and mapping, path planning, and behaviour trees. To accomplish autonomous capabilities, Robot Operating System (ROS) will be used to collect information from sensors, run simulations, and eventually, drive the vehicle.  
 <br/>
 As this is a large system that depends on not just software, but electrical and mechanical components, the full completion of vehicle autonomy may not depend solely on the success of this capstone project. The members of this capstone will work closely with the club and it's members to implement, and adapt to potentially changing requirements or problems that may arise as the various system components come together. 
  
