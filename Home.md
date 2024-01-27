@@ -80,7 +80,7 @@ As this is a large system that depends on not just software, but electrical and 
 <br/>
 
 # Expected architecture
-**Arch goes here**
+![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/df252b7c-86a2-469a-bee8-6b857032838c)
 <br/>
 <br/>
 
