@@ -7,23 +7,15 @@ the section on the first and second release**
 <br/>
 
 # Team members current and future roles
-Sam: sokak074@uottawa.ca
-300200869
+| Name | Email | Stu. No. | Role |
+|----------|----------|----------|----------|
+| Sam | sokak074@uottawa.ca| 300200869 | Business Analyst |
+| Mohanad | mmoha323@uottawa.ca | 300195077 |QA manager|
+| Deb | ioyet006@uottawa.ca | 300174001 |Architect|
+| Joon | slee305@uottawa.ca | 300184520 | Project Manager|
+| Harieshan | helam038@uottawa.ca | 300196433 | Build Manager|
+| Azan | amuba053@uottawa.ca | 300175847 |Lead Developer |
 
-Mohanad: mmoha323@uottawa.ca
-300195077
-
-Deb: ioyet006@uottawa.ca
-300174001
-
-Joon: slee305@uottawa.ca
-300184520
-
-Harieshan: helam038@uottawa.ca
-300196433
-
-Azan: amuba053@uottawa.ca
-300175847
 <br/>
 <br/>
 
