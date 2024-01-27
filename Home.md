@@ -29,7 +29,7 @@ Azan: amuba053@uottawa.ca
 
 # Objectives (Benefit to customer, key things to accomplish, criteria for success)
 
-_Benefit to Customer:_
+**Benefit to Customer:**
 Enhanced Efficiency:
   - Automate snow removal process, reducing manual effort and time.
   - Ensure timely and efficient clearing of snow-covered areas.
