@@ -44,7 +44,33 @@ Azan: amuba053@uottawa.ca
 <br/>
 
 # Legal and social issues
-**Legal issues and stuff**
+It is important to consider and address legal and social issues of technology projects, and this is especially true in our case as the field of autonomous vehicles is relatively modern and controversial.
+
+**Legal Issues:**
+- _Liability and Responsibility:_
+  - Determining who is legally responsible in case of accidents or damage caused by the autonomous snowplow.
+  - This may include establishing liability agreements with all stakeholders involved, including our team (software developers), hardware manufacturers, users, uOttawa Autonomous Vehicle Team, etc.
+- _Regulatory Compliance:_
+  - Ensuring compliance with existing transportation and road safety regulations. This is crucial for an autonomous vehicle project such as this one. 
+  - Moreover, understanding and adhering to specific regulations governing autonomous vehicles, if any, in the project's operating region.
+- _Privacy Concerns:_
+  - Addressing potential privacy issues, especially if the snowplow uses sensors that may inadvertently capture private property or individuals.
+- _Data Security:_
+  - Implementing robust security measures to protect sensitive data collected by the snowplow's sensors.
+  - Complying with data protection laws and regulations to safeguard user information.
+
+**Social Issues:**
+- _Job Displacement:_
+  - Consider and discuss the potential impact of the autonomous snowplow project on traditional snow removal jobs due to increased automation. Explore ways to minimize negative consequences.
+- _Public Perception and Acceptance:_
+  - Assessing public acceptance of autonomous snowplows and addressing any concerns or fears. This can be done by establishing a simple feedback loop with the local community to understand their views on autonomous snowplows.
+- _Accessibility and Inclusivity:_
+  - Consider how the autonomous snowplow project can be designed to benefit a wide range of users and avoid unintentional biases(e.g., algorithm biases against certain groups).
+- _Sustainability Awareness:_
+  - Be mindful of the project's environmental impact and look for small-scale sustainable practices in hardware development, if applicable. 
+- _Ethical Considerations and Decision-Making:_ 
+  - Avoiding discriminatory practices, and considering the societal impact of the technology beyond immediate project goals.
+  - Ensuring that the development and deployment of the autonomous snowplow adhere to ethical standards by discussing potential ethical dilemmas and how the team plans to address them.
 <br/>
 <br/>
 
