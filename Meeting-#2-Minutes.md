@@ -16,5 +16,5 @@
 * Then a full demo at the end of the semester
 
 ### To Do:
-* Keep learning ROS 2 and Nav2 (2 months-ish)
+* Move onto learning Nav2 (robot simulation)
 * Meet up with Mars Rover Team (data exchange)
