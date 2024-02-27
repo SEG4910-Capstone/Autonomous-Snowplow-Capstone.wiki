@@ -2,13 +2,14 @@
 
 ### Meeting Agenda
 * Update Nick on ROS progress
-* Discuss the Mars Rover Team
+* Discuss potential Mars Rover Team collab
+* OAVG meetings
 * Outline next steps
 
 ### Team Updates:
 * The Autonomous Vehicle team is building over the reading week
 * Things not finalized design-wise 
-* Join Nick's autonomous community meeting on Sundays @1p (give them updates 1x a month)
+* Attend the Ottawa Autonomous Vehicle Group (OAVG) meetings on Sundays @1pm (give them updates 1x a month)
 
 ### Demos
 * we have a demo scheduled for the 24th of March
