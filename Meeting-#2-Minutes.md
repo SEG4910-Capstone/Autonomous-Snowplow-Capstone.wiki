@@ -18,4 +18,4 @@
 
 ### To Do:
 * Move onto learning Nav2 (robot simulation)
-* Meet up with Mars Rover Team (data exchange)
+* Meet up with Mars Rover Team (data exchange) - Planned for first week of March
