@@ -1,8 +1,7 @@
 # LIDAR
 https://ouster.com/products/hardware/os0-lidar-sensor <br>
 https://github.com/ouster-lidar/ouster-ros
-- Generates a pointcloud 
-- Will need to convert this pointcloud to a laser scan output for the path planning algo
+The ouster os0 360 lidar scans the environment around, providing a pointcloud map. This pointcloud will need to converted a laser scan output for the path planning algo as it is unable to compute paths for 3d spaces. It will interface with the main computer using an ethernet port, powered by a 24VDC power supply. 
 
 # IMU(inertia measurement unit)
 https://www.sbg-systems.com/wp-content/uploads/Ellipse_Series_Leaflet.pdf
