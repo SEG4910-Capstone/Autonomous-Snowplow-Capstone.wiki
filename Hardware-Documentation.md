@@ -16,6 +16,9 @@ The IMU model being used is the Ellispe-N:
 
 ![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/71093667/70ebf2ff-2cda-4332-9d06-2bd1b6916526)
 
+The drivers we are using for the system can be found here:
+https://github.com/SBG-Systems/sbg_ros2_driver
+
 
 # MOTORS
 ![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/837f4df0-908f-4d03-bbfa-321336fcd68e)
