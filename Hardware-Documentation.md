@@ -34,7 +34,10 @@ As provided by the example above, the serial syntax is provided with each functi
 Each command sent to the motor must be terminated with "\r" for it to understand the input was finished. Additionally, the motor controller runs on a 1 second watchdog timer so if no commands are sent for over a second, it will terminate the action of the last sent command. <br>
 
 # MIRCRO CONTROLLERS(ESP32)
-The esp32 will be used for the remote control. We are using the i2c protocol to communicate between the xavier compputer and the esp32 microcontroller. The main purpose of the esp32 in this project is for the remote. we would like to be able to move the snowplow or have other actions happen by doing it remotely.
+The esp32 will be used for the remote control of the snowplow. We are using the i2c protocol to communicate between the jetson xavier (main computer) and the esp32 microcontroller. The esp will receive control signals from an xbox controller which will then be forwarded to the main computer through the GPIO pins, followed by the custom ros node that will unpack the information received into ros specific data type of sensor_msgs/Joy. <br>
+
+The following library will be used on the jetson xavier to read the incoming data through the i2c procotol. <br>
+https://github.com/amaork/libi2c <br>
 
 some notable features for the choice of using the ESP32 controller:
 ![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/71093667/ae4487b1-6564-4b9a-83ef-2e7157bc8e44)
