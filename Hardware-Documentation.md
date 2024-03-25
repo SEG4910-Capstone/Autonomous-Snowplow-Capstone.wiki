@@ -1,1 +1,15 @@
-blah
+# LIDAR
+
+
+# IMU
+
+
+# MOTORS/MOTOR CONTROLLERS
+
+
+# MIRCRO CONTROLLERS(ESP32)
+
+
+
+
+
