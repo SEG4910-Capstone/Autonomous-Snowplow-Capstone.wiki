@@ -4,7 +4,17 @@ https://github.com/ouster-lidar/ouster-ros
 - Generates a pointcloud 
 - Will need to convert this pointcloud to a laser scan output for the path planning algo
 
-# IMU
+# IMU(inertia measurement unit)
+https://www.sbg-systems.com/wp-content/uploads/Ellipse_Series_Leaflet.pdf
+This is our inertial measurement unit, these are the primary uses and features:
+It has 3 primary hardware components that make up the imu. 3 Axis Gyroscopes, 3 Axis Magnetometers, 3 Axis Accelerometers.
+* Accelerometers read the acceleration it is currently moving at
+* The gyroscopes is used to measure the angle at which the system is currently at
+* Magnetometers measures the forces currently acting on it.
+
+The IMU model being used is the Ellispe-N:
+
+![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/71093667/70ebf2ff-2cda-4332-9d06-2bd1b6916526)
 
 
 # MOTORS
