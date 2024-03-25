@@ -12,7 +12,7 @@
 
 
 ### Simulation
-Simulation of the robot with all the sensors (Lidar, IMU, GPS, encoder) and SLAM implemented. Next step, path planning and keep out zones.
+Simulation of the robot with all the sensors (Lidar, IMU, GPS, encoder) and SLAM implemented. An accurate URDF, to scale model is under development. Next step, path planning and keep out zones.
 
 ## Club updates
 Mechanical design has been approved and construction will begin soon.
