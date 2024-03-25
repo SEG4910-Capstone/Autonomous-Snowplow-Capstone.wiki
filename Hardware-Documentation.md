@@ -16,12 +16,6 @@ The IMU model being used is the Ellispe-N:
 
 ![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/71093667/70ebf2ff-2cda-4332-9d06-2bd1b6916526)
 
-![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/71093667/2215e042-b356-46fa-968e-07e0134cb913)
-
-
-The drivers we are using for the system can be found here:
-https://github.com/SBG-Systems/sbg_ros2_driver
-
 
 # MOTORS
 ![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/837f4df0-908f-4d03-bbfa-321336fcd68e)
@@ -29,6 +23,16 @@ https://github.com/SBG-Systems/sbg_ros2_driver
 Motor operates at 24VDC with no builtin encoders. There are four wires coming out from the motor where two are for VCC, GND, and two other wires for brake control. The brake operates using a electromagnetic mechanism, thus the wires for controlling the physical brakes. In our case, the brakes will not be incorporated in the software control. 
 
 # MOTOR CONTROLLER
+https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/user-manual/272-roboteq-controllers-user-manual-v21/file <br>
+https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/datasheets/hdc24xx-datasheet/847-hdc24xx-datasheet-1/file <br>
+https://www.roboteq.com/microbasic-reference <br>
+The HDC2460 motor controller must interface with the main computer using ros2_control. For ros2_control to send commands to this controller, a driver is required to translate the incoming ros commands to something the controller can understand. So, there are two components to this problem. First, a custom ros2_control hardware interface and second, the driver between the hardware interface and the motor controller itself. <br>
+
+The the following provides some information into what kind of input the motor controller is expecting which will help us to write the driver. <br>
+![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/e58dc215-b819-4d29-a3a8-261a2f93cd3a)
+As provided by the example above, the serial syntax is provided with each function with the expected return values. <br>
+![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/b7e4e3bd-1692-46ed-bd2d-796f5c39ec02)
+Each command sent to the motor must be terminated with "\r" for it to understand the input was finished. Additionally, the motor controller runs on a 1 second watchdog timer so if no commands are sent for over a second, it will terminate the action of the last sent command. <br>
 
 # MIRCRO CONTROLLERS(ESP32)
 
