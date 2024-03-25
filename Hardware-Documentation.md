@@ -29,9 +29,9 @@ https://www.roboteq.com/microbasic-reference <br>
 The HDC2460 motor controller must interface with the main computer using ros2_control. For ros2_control to send commands to this controller, a driver is required to translate the incoming ros commands to something the controller can understand. So, there are two components to this problem. First, a custom ros2_control hardware interface and second, the driver between the hardware interface and the motor controller itself. <br>
 
 The the following provides some information into what kind of input the motor controller is expecting which will help us to write the driver. <br>
-![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/e58dc215-b819-4d29-a3a8-261a2f93cd3a)
+![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/e58dc215-b819-4d29-a3a8-261a2f93cd3a) <br>
 As provided by the example above, the serial syntax is provided with each function with the expected return values. <br>
-![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/b7e4e3bd-1692-46ed-bd2d-796f5c39ec02)
+![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/b7e4e3bd-1692-46ed-bd2d-796f5c39ec02) <br>
 Each command sent to the motor must be terminated with "\r" for it to understand the input was finished. Additionally, the motor controller runs on a 1 second watchdog timer so if no commands are sent for over a second, it will terminate the action of the last sent command. <br>
 
 # MIRCRO CONTROLLERS(ESP32)
