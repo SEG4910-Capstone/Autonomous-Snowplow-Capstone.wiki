@@ -6,7 +6,7 @@
 
 ## Software Update
 ### Remote Control 
-
+We have made progress going through I2C communication principles and various library options in linux. We faced some issues initially with hardware setup, particularly for the jetson xavier. These issues were eventually resolved with the help of extra hardware components provided by the club (e.g., external keyboard and cables). Moreover, we faced issues with package dependencies. We will continue troubleshooting these problems and start testing with the xbox controller this week.
 
 ### Motor controller
 Progress has been made by reading through the [motor documentation](https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/user-manual/272-roboteq-controllers-user-manual-v21/file) to learn how to submit commands in serial to the motor, and successfully sent a command to make it rotate. Currently working on developing the hardware interface.
