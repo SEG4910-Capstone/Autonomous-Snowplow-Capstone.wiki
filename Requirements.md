@@ -23,9 +23,14 @@ Finally, Priority Level 4 requirements are not needed in the system, and are the
 | 2| The autonomous snowplow operators must be able to set goals and monitor the snowplow's progress efficiently| NFR    | This enables them to track progress and make adjustments as needed.|
 |1| The system should implement real-time monitoring and reporting capabilities to detect and address issues.   | NFR    |This is helpful for proactive detection and resolution of issues, enhancing overall reliability.|
 |2| The wheel controller shall ensure translations of commands from the software to hardware with a 95% accuracy rate.     | FR    | This ensures that commands from the software are executed accurately, leading to smoother operation.|
-|3| The user interface should be intuitive and easy to use.   | FR    | This enables operators to interact with the system seamlessly, leading to improved productivity and user satisfaction.
+|3| The user interface should only cause errors from the user at most 5% of the time.   | FR    | This enables operators to interact with the system seamlessly, leading to improved productivity and user satisfaction.
 |3|The wheel control mechanisms must function smoothly without errors or malfunctions. |NFR | This enhances the reliability and safety of the snowplow's movement, contributing to overall system effectiveness.|
 |1|The system shall allow to run test simulations of the snowplow in an artificial environment replicating possible scenarios the snowplow might be in. |NFR | This allows for testing of any changes made, and provides a simpler way to test how the machine would perform in specific situations without having to recreate the environment in real life.|
+|3| The system must have mechanisms in place that will handle hardware or software failures gracefully. |NFR| This ensures that the system can continue operating even in the event of failures, which will maintain efficiency and reduce any downtime.|
+|3| Battery life and power management systems must be optimized for extended operations during long snow removal tasks. | NFR | Ensures that the snowplow can operate for a sufficient duration without needing frequent recharges, increasing operational efficiency.|
+|2| The snowplow must be equipped with lights and audible signals to clearly indicate its operational status and movements to nearby individuals. | FR | Ensures safety for the system and any nearby pedestrians.|
+|1| The system should have localization and mapping capabilities to accurately navigate and operate in dynamic environments. |FR| Localized mapping enables precise navigation and adaptation to changing surroundings, optimizing performance and efficiency.|
+
 
 
 
