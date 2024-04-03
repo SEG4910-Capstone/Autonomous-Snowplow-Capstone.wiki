@@ -13,7 +13,7 @@ Finally, Priority Level 4 requirements are not needed in the system, and are the
 
 | Priority        |    Requirement |            Type | Benefits |
 |:-----------------|:-----------------|:-----------------|:-----------------|
-|1 |The system shall integrate vairous software and hardware components to ultimatley automate the snow removal proces. | FR | This high-level functional requirement aims to enhance efficiency by decreasing labor and time costs associated with manual snow removal.     |
+|1 |The system shall integrate various software and hardware components to ultimately automate the snow removal process. | FR | This high-level functional requirement aims to enhance efficiency by decreasing labor and time costs associated with manual snow removal.     |
 |1 | The system must implement advanced object detection and avoidance mechanisms.    | FR    |  This requirement is necessary to ensure the mitigation of collisions and property damage.   |
 | 2 | The system must integrate sensor data seamlessly into the ROS framework.    | FR   |This provides real-time environmental awareness which is essential for the snowplow's performance.|
 | 1| The system must implement a robust driver for wheel control.    | FR    | Having a robust driver ensures precise control and maneuverability. |
@@ -22,9 +22,10 @@ Finally, Priority Level 4 requirements are not needed in the system, and are the
 | 1| The sensor integration component of the system must provide accurate and consistent data 85% of the time.   | FR    | Accurate and consistent sensor data is crucial for informed decision-making and effective navigation. |
 | 2| The autonomous snowplow operators must be able to set goals and monitor the snowplow's progress efficiently| NFR    | This enables them to track progress and make adjustments as needed.|
 |1| The system should implement real-time monitoring and reporting capabilities to detect and address issues.   | NFR    |This is helpful for proactive detection and resolution of issues, enhancing overall reliability.|
-|2| The wheel controler shall ensure translations of commands from the software to hardware with a 95% accuracy rate.     | FR    | This ensures that commands from the software are executed accurately, leading to smoother operation.|
+|2| The wheel controller shall ensure translations of commands from the software to hardware with a 95% accuracy rate.     | FR    | This ensures that commands from the software are executed accurately, leading to smoother operation.|
 |3| The user interface should be intuitive and easy to use.   | FR    | This enables operators to interact with the system seamlessly, leading to improved productivity and user satisfaction.
 |3|The wheel control mechanisms must function smoothly without errors or malfunctions. |NFR | This enhances the reliability and safety of the snowplow's movement, contributing to overall system effectiveness.|
+|1|The system shall allow to run test simulations of the snowplow in an artificial environment replicating possible scenarios the snowplow might be in. |NFR | This allows for testing of any changes made, and provides a simpler way to test how the machine would perform in specific situations without having to recreate the environment in real life.|
 
 
 
