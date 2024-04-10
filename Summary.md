@@ -3,7 +3,7 @@ How each member contributed (a table works).
 
 | Team Member   | Contributions | Estimated Time Spent |
 | ------------- | ------------- | -------------------- |
-| Azan  | contributions  | time spent  |
+| Azan  | <ul><li>Assisted in developing and refining simulation environment within Rviz and Gazebo</li><li>Assisted in project documentation and management</li>  | ~ 60-70 hrs  |
 | Deb  | contributions  | time spent  |
 | Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor Controller</li><li>Assisted in project documentation and management</li> | ~ 60-70 hrs  |
 | Joon | contributions  | time spent  |
