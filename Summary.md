@@ -42,6 +42,10 @@ https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/docume
 https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/datasheets/hdc24xx-datasheet/847-hdc24xx-datasheet-1/file
 <br/>
 https://www.roboteq.com/microbasic-reference
+<br/>
+https://github.com/ros-controls/ros2_control_demos/tree/humble/example_2
+<br/>
+https://github.com/joshnewans/diffdrive_arduino/tree/humble
 
 Micro Controller Documents
 <br/>
