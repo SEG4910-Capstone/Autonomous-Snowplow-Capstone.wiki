@@ -1,21 +1,22 @@
-How each member contributed (a table works).
+# Capstone Summary
 
+## Member Contribution Table
 
 | Team Member   | Contributions | Estimated Time Spent |
 | ------------- | ------------- | -------------------- |
 | Azan  | <ul><li>Assisted in developing and refining simulation environment within Rviz and Gazebo</li><li>Assisted in project documentation and management</li>  | ~ 60-70 hrs  |
-| Deb  | contributions  | time spent  |
+| Deb  | <ul><li>Assisted in business analysis documentation and meeting management</li><li>Assisted with remote controller implementation </li>   | ~50-60hrs  |
 | Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor Controller</li><li>Assisted in project documentation and management</li> | ~ 60-70 hrs  |
 | Joon | contributions  | time spent  |
 | Mohanad | <ul><li>Implemented and tested I2C communication between xbox controller/esp32 and jetson xavier</li><li>Developed ```xbox_remote_control``` ros package for handling remote control</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 60-70 hrs  |
 | Sam | contributions  | time spent  |
 
-**Summary of issues you have had to consider and resolve**
+### Summary of issues you have had to consider and resolve
 
 An early issue we had was learning the new tech stack and trying to integrate the tech stack in Mac environments. We were able to resolve this by following hands-on tutorials and reading documentation. We also had to consider the best way to split up the project to ensure we could all simultaneously work on it. We had client meetings that provided insights into the best way to resolve this issue. Throughout the semester, we all encountered roadblocks and reached out to knowledgeable members of the Autonomous Vehicles Team for support. We also spent some time finding useful and relevant tutorials, libraries, and repos to assist us. 
 
 
-**A list of all documents produced in the Wiki (with links).**
+### Wiki Documents
 
 Meeting Note Links
 <br/>
@@ -53,12 +54,12 @@ Micro Controller Documents
 <br/>
 https://github.com/amaork/libi2c
 
-**Have you achieved what you planned for the first semester?**
+### Have you achieved what you planned for the first semester?
 <br/> 
 We were able to achieve the majority of the tasks that we had planned to accomplish for this first semester. Most of our members had a very limited understanding of the tech stack required for this project, such as using ROS/NAV2, and as anticipated, we spent the first few weeks of the semester reading through various documentation and completing different tutorials. 
 <br/> 
 After we had developed an appropriate knowledge base, we were able to proceed and complete most of the tasks we had outlined at the beginning of the semester, such as creating a driver to act as a hardware interface for the motor controller, that is able to translate commands inputted to a computer into a serial format that the motor can understand. This semester we have also created simulations that are able to detect objects with decision trees, as well as handled reading inputs from an Xbox controller that can be used to control the snowplow.
 
-**What is your plan for the second semester (one paragraph).**
+### What is your plan for the second semester?
 <br/> 
-Now that we have developed several of the components independently, our main focus for next semester is to bring everything we have developed together, into one single refined product. Our client had also requested that we update their club website, which will be an additional task that we will undertake for next semester
+Now that we have developed several of the components independently, our main focus for next semester is to bring everything we have developed together, into one single refined product. Our client had also requested that we update their club website, which will be an additional task that we will undertake for the next semester.
