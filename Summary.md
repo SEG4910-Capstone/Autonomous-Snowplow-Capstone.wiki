@@ -1,6 +1,5 @@
-# Captone Summary
+How each member contributed (a table works).
 
-## Member Contribution Table
 
 | Team Member   | Contributions | Estimated Time Spent |
 | ------------- | ------------- | -------------------- |
@@ -11,16 +10,16 @@
 | Mohanad | contributions  | time spent  |
 | Sam | contributions  | time spent  |
 
-## Issues
-Challenges
-Setting up Mac environment
-Use of new technologies
-Simulation was not consistent across environments
-Simulation conditions are a bit unstable
+**Summary of issues you have had to consider and resolve**
 
 
+**A list of all documents produced in the Wiki (with links).**
 
-## Wiki Documents (with links)
+Meeting Note Links
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%231-Minutes
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%232-Minutes
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%233-Minutes
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%234-Minutes
 
 LIDAR Documents
 https://ouster.com/products/hardware/os0-lidar-sensor
@@ -37,11 +36,11 @@ https://www.roboteq.com/microbasic-reference
 Micro Controller Documents
 https://github.com/amaork/libi2c
 
-### Have you achieved what you planned for the first semester?
+**Have you achieved what you planned for the first semester?**
 <br/> 
 We were able to achieve the majority of the tasks that we had planned to accomplish for this first semester. Most of our members had a very limited understanding of the tech stack required for this project, such as using ROS/NAV2, and as anticipated, we spent the first few weeks of the semester reading through various documentation and completing different tutorials. After we had developed an appropriate knowledge base, we were able to proceed and complete most of the tasks we had outlined at the beginning of the semester, such as creating a driver to act as a hardware interface for the motor controller, that is able to translate commands into a serial format that the motor can understand. This semester we have also created simulations that are able to detect objects with decision trees, as well as reading inputs from an Xbox controller that can be used to control the snowplow
 
-### What is your plan for the second semester (one paragraph)
+**What is your plan for the second semester (one paragraph).**
 <br/> 
 Now that we have developed several of the components independently, our main focus for next semester is to bring everything we have developed together, into one single refined product. 
 
