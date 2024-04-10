@@ -28,6 +28,7 @@ Meeting 4 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki
 LIDAR Documents
 <br/>
 https://ouster.com/products/hardware/os0-lidar-sensor
+<br/>
 https://github.com/ouster-lidar/ouster-ros
 
 IMU Documents
@@ -37,7 +38,9 @@ https://www.sbg-systems.com/wp-content/uploads/Ellipse_Series_Leaflet.pdf
 Motor Controller Documents
 <br/>
 https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/user-manual/272-roboteq-controllers-user-manual-v21/file
+<br/>
 https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/datasheets/hdc24xx-datasheet/847-hdc24xx-datasheet-1/file
+<br/>
 https://www.roboteq.com/microbasic-reference
 
 Micro Controller Documents
