@@ -12,6 +12,8 @@ How each member contributed (a table works).
 
 **Summary of issues you have had to consider and resolve**
 
+An early issue we had was learning the new tech stack and trying to integrate the tech stack in Mac environments. We were able to resolve this by following hands-on tutorials and reading documentation. We also had to consider the best way to split up the project to ensure we could all simultaneously work on it. We had client meetings that provided insights into the best way to resolve this issue. Throughout the semester, we all encountered roadblocks and reached out to knowledgeable members of the Autonomous Vehicles Team for support. We also spent some time finding useful and relevant tutorials, libraries, and repos to assist us. 
+
 
 **A list of all documents produced in the Wiki (with links).**
 
