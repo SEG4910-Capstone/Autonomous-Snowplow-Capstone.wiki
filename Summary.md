@@ -5,7 +5,7 @@ How each member contributed (a table works).
 | ------------- | ------------- | -------------------- |
 | Azan  | contributions  | time spent  |
 | Deb  | contributions  | time spent  |
-| Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor</li><li>Assisted in project documentation and management</li> | ~60-70 hrs  |
+| Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor</li><li>Assisted in project documentation and management</li> | ~ 60-70 hrs  |
 | Joon | contributions  | time spent  |
 | Mohanad | <ul><li>Implemented and tested I2C communication between xbox controller/esp32 and jetson xavier</li><li>Developed ```xbox_remote_control``` ros package for handling remote control</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 60-70 hrs  |
 | Sam | contributions  | time spent  |
@@ -53,10 +53,10 @@ https://github.com/amaork/libi2c
 
 **Have you achieved what you planned for the first semester?**
 <br/> 
-We were able to achieve the majority of the tasks that we had planned to accomplish for this first semester. Most of our members had a very limited understanding of the tech stack required for this project, such as using ROS/NAV2, and as anticipated, we spent the first few weeks of the semester reading through various documentation and completing different tutorials. After we had developed an appropriate knowledge base, we were able to proceed and complete most of the tasks we had outlined at the beginning of the semester, such as creating a driver to act as a hardware interface for the motor controller, that is able to translate commands into a serial format that the motor can understand. This semester we have also created simulations that are able to detect objects with decision trees, as well as reading inputs from an Xbox controller that can be used to control the snowplow
+We were able to achieve the majority of the tasks that we had planned to accomplish for this first semester. Most of our members had a very limited understanding of the tech stack required for this project, such as using ROS/NAV2, and as anticipated, we spent the first few weeks of the semester reading through various documentation and completing different tutorials. 
+<br/> 
+After we had developed an appropriate knowledge base, we were able to proceed and complete most of the tasks we had outlined at the beginning of the semester, such as creating a driver to act as a hardware interface for the motor controller, that is able to translate commands inputted to a computer into a serial format that the motor can understand. This semester we have also created simulations that are able to detect objects with decision trees, as well as handled reading inputs from an Xbox controller that can be used to control the snowplow.
 
 **What is your plan for the second semester (one paragraph).**
 <br/> 
-Now that we have developed several of the components independently, our main focus for next semester is to bring everything we have developed together, into one single refined product. 
-
-Our client had also requested that we update their club website, which will be an additional task that we will undertake for next semester
+Now that we have developed several of the components independently, our main focus for next semester is to bring everything we have developed together, into one single refined product. Our client had also requested that we update their club website, which will be an additional task that we will undertake for next semester
