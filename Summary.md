@@ -17,24 +17,28 @@ How each member contributed (a table works).
 
 Meeting Note Links
 <br/>
-https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%231-Minutes
-https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%232-Minutes
-https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%233-Minutes
-https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%234-Minutes
+Meeting 1 - https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%231-Minutes
+Meeting 2 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%232-Minutes
+Meeting 3 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%233-Minutes
+Meeting 4 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%234-Minutes
 
 LIDAR Documents
+<br/>
 https://ouster.com/products/hardware/os0-lidar-sensor
 https://github.com/ouster-lidar/ouster-ros
 
 IMU Documents
+<br/>
 https://www.sbg-systems.com/wp-content/uploads/Ellipse_Series_Leaflet.pdf 
 
 Motor Controller Documents
+<br/>
 https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/user-manual/272-roboteq-controllers-user-manual-v21/file
 https://www.roboteq.com/docman-list/motor-controllers-documents-and-files/documentation/datasheets/hdc24xx-datasheet/847-hdc24xx-datasheet-1/file
 https://www.roboteq.com/microbasic-reference
 
 Micro Controller Documents
+<br/>
 https://github.com/amaork/libi2c
 
 **Have you achieved what you planned for the first semester?**
