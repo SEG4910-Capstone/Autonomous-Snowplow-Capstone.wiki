@@ -5,7 +5,7 @@ How each member contributed (a table works).
 | ------------- | ------------- | -------------------- |
 | Azan  | contributions  | time spent  |
 | Deb  | contributions  | time spent  |
-| Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor</li><li>Assisted in project documentation and management</li> | ~ 60-70 hrs  |
+| Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor Controller</li><li>Assisted in project documentation and management</li> | ~ 60-70 hrs  |
 | Joon | contributions  | time spent  |
 | Mohanad | <ul><li>Implemented and tested I2C communication between xbox controller/esp32 and jetson xavier</li><li>Developed ```xbox_remote_control``` ros package for handling remote control</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 60-70 hrs  |
 | Sam | contributions  | time spent  |
