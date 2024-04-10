@@ -7,7 +7,7 @@ How each member contributed (a table works).
 | Deb  | contributions  | time spent  |
 | Harieshan | Hardware Interface for HDC2460 Motor | time spent  |
 | Joon | contributions  | time spent  |
-| Mohanad | contributions  | time spent  |
+| Mohanad | <ul><li>Implemented and tested I2C communication between xbox controller/esp32 and jetson xavier</li><li>Developed ```xbox_remote_control``` ros package for handling remote control</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 60-70 hrs  |
 | Sam | contributions  | time spent  |
 
 **Summary of issues you have had to consider and resolve**
