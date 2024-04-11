@@ -9,7 +9,7 @@
 | Harieshan | <ul><li>Developed Hardware Interface for HDC2460 Motor Controller</li><li>Assisted in project documentation and management</li> | ~ 60-70 hrs  |
 | Joon | <ul><li>Implemented and tested Nav2 functionalities (Path planning, BT, SLAM)</li><li>Assisted with HDC2460 driver development</li><li>Researched and held tutorial session for ROS development</li></ul>  | ~ 60-70 hrs  |
 | Mohanad | <ul><li>Implemented and tested I2C communication between xbox controller/esp32 and jetson xavier</li><li>Developed ```xbox_remote_control``` ros package for handling remote control</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 60-70 hrs  |
-| Sam | <ul><li> Designed the Snowplow for virtual simulation testing </li> <li> Worked on getting precise weight & force distribution for simulation  </li> <li> Assisted in system description definition  </li> </ul>| time spent  |
+| Sam | <ul><li> Designed the Snowplow for virtual simulation testing </li> <li> Worked on getting precise weight & force distribution for simulation  </li> <li> Assisted in system description definition  </li> </ul>| ~ 60-70 hrs  |
 
 ### Summary of issues you have had to consider and resolve
 
