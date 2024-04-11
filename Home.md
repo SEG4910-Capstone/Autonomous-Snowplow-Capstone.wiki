@@ -11,12 +11,12 @@ As this is a large system that depends on not just software, but electrical and 
 # Team members current and future roles
 | Name | Email | Stu. No. | Role |
 |----------|----------|----------|----------|
-| Sam | sokak074@uottawa.ca| 300200869 | Business Analyst |
-| Mohanad | mmoha323@uottawa.ca | 300195077 |QA manager|
-| Deb | ioyet006@uottawa.ca | 300174001 |Architect|
-| Joon | slee305@uottawa.ca | 300184520 | Project Manager|
-| Harieshan | helam038@uottawa.ca | 300196433 | Build Manager|
-| Azan | amuba053@uottawa.ca | 300175847 |Lead Developer |
+| Sam | sokak074@uottawa.ca| 300200869 | Software Developer |
+| Mohanad | mmoha323@uottawa.ca | 300195077 | Systems Developer |
+| Deb | ioyet006@uottawa.ca | 300174001 | Systems Developer |
+| Joon | slee305@uottawa.ca | 300184520 | Project Manager |
+| Harieshan | helam038@uottawa.ca | 300196433 | Controls Developer |
+| Azan | amuba053@uottawa.ca | 300175847 | Software Developer |
 
 <br/>
 <br/>
