@@ -61,6 +61,11 @@ https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnn
 </br>
 
 ### Relevant Github Links
+Github Issues Page (including issues for all software components): 
+<br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues?q=is%3Aissue
+<br/>
+
 Motor controller GitHub link: 
 <br/>
 https://github.com/SEG4910-Capstone/motor-controller 
