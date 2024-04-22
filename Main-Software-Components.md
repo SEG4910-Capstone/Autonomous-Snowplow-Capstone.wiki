@@ -26,40 +26,24 @@ The relevant code for remote control (i.e., `xbox_remote_control` ros package) c
 # 3. Simulation
 [Simulation package repository](https://github.com/SEG4910-Capstone/ros-workspace/tree/main/src/snowplow)
 For the simulation many different components were required. This was broken down into many small incremental steps as can be observed in the following issues.
-### Simulated Plow movement: 
-<br/>
-[Issue 18](https://github.com/SEG4910-Capstone/ros-workspace/issues/18)
-<br/>
-[Issue 17](https://github.com/SEG4910-Capstone/ros-workspace/issues/17)
-<br/>
-[Issue 16](https://github.com/SEG4910-Capstone/ros-workspace/issues/16)
-<br/>
-[Issue 15](https://github.com/SEG4910-Capstone/ros-workspace/issues/15)
-<br/>
-[Issue 14](https://github.com/SEG4910-Capstone/ros-workspace/issues/14)
-<br/>
-[Issue 13](https://github.com/SEG4910-Capstone/ros-workspace/issues/13)
-<br/>
-[Issue 12](https://github.com/SEG4910-Capstone/ros-workspace/issues/12)
-<br/>
-[Issue 11](https://github.com/SEG4910-Capstone/ros-workspace/issues/11)<br/>
-[Issue 10](https://github.com/SEG4910-Capstone/ros-workspace/issues/10)
-<br/>
-[Issue 2](https://github.com/SEG4910-Capstone/ros-workspace/issues/2)
-<br/>
-[Issue 3](https://github.com/SEG4910-Capstone/ros-workspace/issues/3)
-<br/>
+### Simulated Plow Movement: 
+* [Setup Nav 2](https://github.com/SEG4910-Capstone/ros-workspace/issues/12)
+  * [Goal setting](https://github.com/SEG4910-Capstone/ros-workspace/issues/18)
+  * [Recovery behaviour](https://github.com/SEG4910-Capstone/ros-workspace/issues/17)
+  * [Keep out zones](https://github.com/SEG4910-Capstone/ros-workspace/issues/16)
+  * [Path planning](https://github.com/SEG4910-Capstone/ros-workspace/issues/15)
+  * [SLAM](https://github.com/SEG4910-Capstone/ros-workspace/issues/14)
+  * [Robot footprint](https://github.com/SEG4910-Capstone/ros-workspace/issues/13)
+  * [Ensure smoothness (optional for now)](https://github.com/SEG4910-Capstone/ros-workspace/issues/19)
+* [Setup robot_localization](https://github.com/SEG4910-Capstone/ros-workspace/issues/11)
+* [Setup the virtual sensors](https://github.com/SEG4910-Capstone/ros-workspace/issues/10)
+* [Map is not loaded automatically on slam](https://github.com/SEG4910-Capstone/ros-workspace/issues/3)
+* [Some jitter observed in transforms when SLAM is running](https://github.com/SEG4910-Capstone/ros-workspace/issues/2)
 
+### Launch Management
+* [Install packages automatically](https://github.com/SEG4910-Capstone/ros-workspace/issues/5)
 
-### Launch management
-<br/>
-
-[Issue 5](https://github.com/SEG4910-Capstone/ros-workspace/issues/5)
-
-<br/>
-
-### Robot design & setup: <br/>
-[Issue 9](https://github.com/SEG4910-Capstone/ros-workspace/issues/9)
-<br/>
-[Setting up robot footprint](https://github.com/SEG4910-Capstone/ros-workspace/issues/13)
+### Robot Design & Setup:
+* [Design URDF](https://github.com/SEG4910-Capstone/ros-workspace/issues/9)
+* [Robot footprint](https://github.com/SEG4910-Capstone/ros-workspace/issues/13)
 
