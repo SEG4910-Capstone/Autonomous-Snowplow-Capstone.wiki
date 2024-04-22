@@ -27,20 +27,24 @@ The simulation was our main testing environment for quality assurance. We had is
 The following issues cover the requirements for the simulation for the robot:
 
 ### Simulated Plow movement: 
-https://github.com/SEG4910-Capstone/ros-workspace/issues/18
-https://github.com/SEG4910-Capstone/ros-workspace/issues/17
-https://github.com/SEG4910-Capstone/ros-workspace/issues/16
-https://github.com/SEG4910-Capstone/ros-workspace/issues/15
-https://github.com/SEG4910-Capstone/ros-workspace/issues/14
-https://github.com/SEG4910-Capstone/ros-workspace/issues/13
-https://github.com/SEG4910-Capstone/ros-workspace/issues/12
-https://github.com/SEG4910-Capstone/ros-workspace/issues/11
-https://github.com/SEG4910-Capstone/ros-workspace/issues/10
-https://github.com/SEG4910-Capstone/ros-workspace/issues/2
-https://github.com/SEG4910-Capstone/ros-workspace/issues/3
+<br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/18 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/17 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/16 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/15 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/14 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/13 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/12 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/11 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/10 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/2 <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/3 <br/>
+
+<br/>
 
 ### Launch management
-https://github.com/SEG4910-Capstone/ros-workspace/issues/5
+<br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/5 <br/>
 
-### Robot design & setup:
-https://github.com/SEG4910-Capstone/ros-workspace/issues/9
+### Robot design & setup: <br/>
+https://github.com/SEG4910-Capstone/ros-workspace/issues/9 <br/>
