@@ -45,5 +45,7 @@ For the simulation many different components were required. This was broken down
 
 ### Robot Design & Setup:
 * [Design URDF](https://github.com/SEG4910-Capstone/ros-workspace/issues/9)
-* [Robot footprint](https://github.com/SEG4910-Capstone/ros-workspace/issues/13)
+
+### Virtual sensors
+* [Setting up virtual sensors](https://github.com/SEG4910-Capstone/ros-workspace/issues/31)
 
