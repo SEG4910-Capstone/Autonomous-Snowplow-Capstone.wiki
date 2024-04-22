@@ -24,7 +24,7 @@ The following github issues cover the various tasks related to this component (i
 The relevant code for remote control (i.e., `xbox_remote_control` ros package) can be found in the following repository: https://github.com/SEG4910-Capstone/xbox_remote_control
 
 # 3. Simulation
-[Simulation package repository](https://github.com/SEG4910-Capstone/ros-workspace/tree/main/src/snowplow)
+[Simulation package repository](https://github.com/SEG4910-Capstone/ros-workspace/tree/main/src/snowplow) <br>
 For the simulation many different components were required. This was broken down into many small incremental steps as can be observed in the following issues.
 ### Simulated Plow Movement: 
 * [Setup Nav 2](https://github.com/SEG4910-Capstone/ros-workspace/issues/12)
