@@ -1,7 +1,5 @@
-# Main Software Components
+# Motor Control
 
-## Motor Control
+# Remote Control
 
-## Remote Control
-
-## Simulation
+# Simulation
