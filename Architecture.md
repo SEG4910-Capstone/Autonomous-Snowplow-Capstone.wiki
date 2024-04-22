@@ -1,5 +1,3 @@
-# Project structure/Repository Layout
-
 # Software and Hardware Architecture
 ## Hardware Architecture
 ![Hardware_Software Interaction Diagram(2)](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/a51a1c73-76e6-4059-aafc-ab8842669845)
