@@ -55,11 +55,12 @@ Micro Controller Documents
 https://github.com/amaork/libi2c
 <br/>
 
-Link to presentation slides/documentation on software
+### Link to presentation slides with software architectures
 </br>
 https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnnocQ/edit
 </br>
 
+### Relevant Github Links
 Motor controller GitHub link: 
 <br/>
 https://github.com/SEG4910-Capstone/motor-controller 
@@ -75,7 +76,7 @@ Simulation GitHub link:
 https://github.com/SEG4910-Capstone/ros-workspace/tree/main/src/snowplow 
 <br/>
 
-ouster ros driver github link:
+ouster ros driver Github link:
 <br/>
 https://github.com/ouster-lidar/ouster-ros/tree/3f9790713efb56099a7348aec6bdefa3e6807279
 <br/>
