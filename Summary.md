@@ -53,9 +53,41 @@ https://github.com/joshnewans/diffdrive_arduino/tree/humble
 Micro Controller Documents
 <br/>
 https://github.com/amaork/libi2c
+<br/>
+
+Link to presentation slides/documentation on software
+</br>
+https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnnocQ/edit
+</br>
+
+Motor controller GitHub link: 
+<br/>
+https://github.com/SEG4910-Capstone/motor-controller 
+<br/>
+
+Xbox remote control Github link: 
+<br/>
+https://github.com/SEG4910-Capstone/xbox_remote_control 
+<br/>
+
+Simulation GitHub link:
+<br/>
+https://github.com/SEG4910-Capstone/ros-workspace/tree/main/src/snowplow 
+<br/>
+
+ouster ros driver github link:
+<br/>
+https://github.com/ouster-lidar/ouster-ros/tree/3f9790713efb56099a7348aec6bdefa3e6807279
+<br/>
+
+Sbg systems GitHub link:
+<br/>
+https://github.com/SBG-Systems/sbg_ros2_driver/tree/aa63b9a189a45e0000776049e6726241a65e23c3
+<br/>
 
 ### Have you achieved what you planned for the first semester?
 <br/> 
+
 We were able to achieve the majority of the tasks that we had planned to accomplish for this first semester. Most of our members had a very limited understanding of the tech stack required for this project, such as using ROS/NAV2, and as anticipated, we spent the first few weeks of the semester reading through various documentation and completing different tutorials. 
 <br/> 
 After we had developed an appropriate knowledge base, we were able to proceed and complete most of the tasks we had outlined at the beginning of the semester, such as creating a driver to act as a hardware interface for the motor controller, that is able to translate commands inputted to a computer into a serial format that the motor can understand. This semester we have also created simulations that are able to detect objects with decision trees, as well as handled reading inputs from an Xbox controller that can be used to control the snowplow.
