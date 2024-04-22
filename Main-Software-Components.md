@@ -28,8 +28,8 @@ The following issues cover the requirements for the simulation for the robot:
 
 ### Simulated Plow movement: 
 <br/>
-[Issue 18](https://github.com/SEG4910-Capstone/ros-workspace/issues/16)
 
+[Issue 18](https://github.com/SEG4910-Capstone/ros-workspace/issues/18)
 [Issue 17](https://github.com/SEG4910-Capstone/ros-workspace/issues/17)
 <br/>
 [Issue 16](https://github.com/SEG4910-Capstone/ros-workspace/issues/16)
