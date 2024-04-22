@@ -3,14 +3,14 @@
 ![Hardware_Software Interaction Diagram(2)](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/a51a1c73-76e6-4059-aafc-ab8842669845)
 https://lucid.app/lucidchart/4f78608a-6b55-4d57-a6cd-5b4051c90d1f/edit?viewport_loc=548%2C-1397%2C2928%2C1357%2C0_0&invitationId=inv_e0c71f44-8e2b-4572-9320-62e7bf08ef49 
 <br>
-As observed by the image above, the sensors feed information into the main computer which uses that information to process and generate signals to the motor controller. The motor controller than controls the power going through the motors to move the vehicle. For other inputs, there is the xbox controller and the estop. The xbox controller is also there for manual control of the vehicle and the estop is there to kill power to the motor, stopping the vehicle in emergencies. 
+As observed by the image above, the sensors feed information into the main computer which uses that information to process and generate signals to the motor controller. The motor controller then controls the power going through the motors to move the vehicle. For other inputs, there is the xbox controller and the estop. The xbox controller is used for manual (remote) control of the vehicle and the estop is there to kill power to the motor, stopping the vehicle in emergencies. 
 <br>
 
 ## Software Architecture
 ![Capstone Package View](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/9e89f507-f9c1-49c1-a8f5-171f6aed22a4)
 https://lucid.app/lucidchart/7f2668e8-1a73-4a9a-8676-0b375681cd0a/edit?viewport_loc=-2484%2C-2277%2C4567%2C2116%2C0_0&invitationId=inv_9f5d182a-b1f3-4c0c-8b2f-c8437a9adf86 
 <br>
-In our software, there are three major different areas that are colour coded and labelled in the legend as shown. The _external controls_ are packages/nodes that are relating to transmitting/receiving information from components outside of the computing device. The green _virtual simulation_ are packages/nodes that relate to simulation of the robot and environment as the name suggests. Lastly, the _processing_ relate to packages/nodes that handle with the processing of the data and examples of these include path planning, behaviour trees, and SLAM.
+In our software, there are three major different areas that are colour coded and labelled in the legend as shown. The _external controls_ blocks (in red) are packages/nodes that are related to transmitting/receiving information from components outside of the computing device. The _virtual simulation_ blocks (in green) are packages/nodes that, as the name suggests, relate to simulation of the robot and environment. Lastly, the _processing_ blocks (in blue) are packages/nodes that handle the processing of the data. Examples of these include path planning, behaviour trees, and SLAM.
 <br>
 
 ## Software-Hardware Architecture
