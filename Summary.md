@@ -71,7 +71,7 @@ https://github.com/amaork/libi2c
 
 ### Link to presentation slides with software architectures
 </br>
-https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnnocQ/edit
+https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnnocQ/edit?usp=sharing
 </br>
 
 ### Relevant Github Links
