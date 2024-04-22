@@ -69,7 +69,7 @@ Micro Controller Documents
 https://github.com/amaork/libi2c
 <br/>
 
-### Link to presentation slides with software architectures
+### Link to Presentation Slides
 </br>
 https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnnocQ/edit?usp=sharing
 </br>
