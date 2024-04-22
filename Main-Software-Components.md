@@ -42,8 +42,7 @@ The following issues cover the requirements for the simulation for the robot:
 <br/>
 [Issue 12](https://github.com/SEG4910-Capstone/ros-workspace/issues/12)
 <br/>
-[Issue 11](https://github.com/SEG4910-Capstone/ros-workspace/issues/11)
-<br/>
+[Issue 11](https://github.com/SEG4910-Capstone/ros-workspace/issues/11)<br/>
 [Issue 10](https://github.com/SEG4910-Capstone/ros-workspace/issues/10)
 <br/>
 [Issue 2](https://github.com/SEG4910-Capstone/ros-workspace/issues/2)
