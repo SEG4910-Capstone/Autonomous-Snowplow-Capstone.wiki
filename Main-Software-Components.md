@@ -1,4 +1,5 @@
 # 1. Motor Control
+[Motor controller repository](https://github.com/SEG4910-Capstone/motor-controller) <br>
 This component revolved around developing a custom hardware interface for the HDC2460 motor controller. It's purpose is to translate commands from ros2_control into a format that the motor controller understands, which in this case is through serial communication.
 
 The following are the relevant GitHub issues that were used to track the completion of this task:
@@ -8,7 +9,8 @@ The following are the relevant GitHub issues that were used to track the complet
 The code for this component can be located in the following repository: https://github.com/SEG4910-Capstone/motor-controller
 
 
-# 2. Remote Control
+# 2. Remote Control 
+[Remote control repository](https://github.com/SEG4910-Capstone/xbox_remote_control) <br>
 This component involves using an Xbox controller to transmit commands wirelessly and process them in ROS into command signals for manually operating the snowplow. 
 
 The following github issues cover the various tasks related to this component (in this case it is one main issue divided into sub-issues): 
@@ -22,13 +24,10 @@ The following github issues cover the various tasks related to this component (i
 The relevant code for remote control (i.e., `xbox_remote_control` ros package) can be found in the following repository: https://github.com/SEG4910-Capstone/xbox_remote_control
 
 # 3. Simulation
-
-The simulation was our main testing environment for quality assurance. We had issues that helped us to build this environment.
-The following issues cover the requirements for the simulation for the robot:
-
+[Simulation package repository](https://github.com/SEG4910-Capstone/ros-workspace/tree/main/src/snowplow)
+For the simulation many different components were required. This was broken down into many small incremental steps as can be observed in the following issues.
 ### Simulated Plow movement: 
 <br/>
-
 [Issue 18](https://github.com/SEG4910-Capstone/ros-workspace/issues/18)
 <br/>
 [Issue 17](https://github.com/SEG4910-Capstone/ros-workspace/issues/17)
@@ -62,3 +61,5 @@ The following issues cover the requirements for the simulation for the robot:
 ### Robot design & setup: <br/>
 [Issue 9](https://github.com/SEG4910-Capstone/ros-workspace/issues/9)
 <br/>
+[Setting up robot footprint](https://github.com/SEG4910-Capstone/ros-workspace/issues/13)
+
