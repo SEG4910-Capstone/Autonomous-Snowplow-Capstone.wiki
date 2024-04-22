@@ -11,6 +11,6 @@ The following github issues cover the various tasks related to this component (i
   * [Create Launch Files for the Joystick ROS node and the teleop_twist_joy node for converting xbox data to cmd_vel signals](https://github.com/SEG4910-Capstone/ros-workspace/issues/30)
 
 
-The relevant code for remote control can be found in the following repository: https://github.com/SEG4910-Capstone/xbox_remote_control
+The relevant code for remote control (i.e., `xbox_remote_control` ros package) can be found in the following repository: https://github.com/SEG4910-Capstone/xbox_remote_control
 
 # 3. Simulation
