@@ -33,6 +33,25 @@ As provided by the example above, the serial syntax is provided with each functi
 ![image](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/assets/67022316/b7e4e3bd-1692-46ed-bd2d-796f5c39ec02) <br>
 Each command sent to the motor must be terminated with "\r" for it to understand the input was finished. Additionally, the motor controller runs on a 1 second watchdog timer so if no commands are sent for over a second, it will terminate the action of the last sent command. <br>
 
+# ENCODERS
+
+In order to read the current position values of the wheels, and from that the velocity, a quadrature encoder is being used. The following documentation is what was used in order to correctly wire the encoder to the HDC2460 motor controller. <br>
+
+![image](https://github.com/user-attachments/assets/df8f4e3c-199f-4ea1-ba06-91159dd4a5ea)
+
+1a and 1b refer to A+ and B+ respectively, and similarly 2a and 2b refer to A- and B- respectively. <br>
+
+![image](https://github.com/user-attachments/assets/4a03f8f9-ab91-4230-895f-f7caa51986db)
+
+From these two diagrams, the following wire/port pairs were determined: <br>
+
+![image](https://github.com/user-attachments/assets/9a0be31b-f51c-48bc-8b32-36fc20e34bf3)
+
+The following image shows the wiring on the actual motor controller: <br>
+
+![image](https://github.com/user-attachments/assets/0976c82a-d7ff-4378-a7e4-cb20e62d82a3)
+
+
 # MIRCRO CONTROLLERS(ESP32)
 The esp32 will be used for the remote control of the snowplow. We are using the i2c protocol to communicate between the jetson xavier (main computer) and the esp32 microcontroller. The esp will receive control signals from an xbox controller which will then be forwarded to the main computer through the GPIO pins, followed by the custom ros node that will unpack the information received into ros specific data type of sensor_msgs/Joy. <br>
 
