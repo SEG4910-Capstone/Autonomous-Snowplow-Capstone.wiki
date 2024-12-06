@@ -51,3 +51,17 @@ For the simulation, many different components were required. This was broken dow
 ### Virtual sensors
 * [Setting up virtual sensors](https://github.com/SEG4910-Capstone/ros-workspace/issues/31)
 
+# 4. Website
+[Website repository](https://github.com/SEG4910-Capstone/website) <br>
+This component focused on developing a modern, responsive website for the uOttawa Autonomous Vehicles Club, designed to present updated content and align with the club’s branding while ensuring seamless navigation and scalability across devices.
+
+The following are the relevant GitHub issues that were used to track the completion of this task:
+* [Implement Prototype Design](https://github.com/SEG4910-Capstone/ros-workspace/issues/37)
+* [Bug Fixing on Homepage](https://github.com/SEG4910-Capstone/ros-workspace/issues/67)
+* [Bug Fixing on Partner Page](https://github.com/SEG4910-Capstone/ros-workspace/issues/68)
+* [Bug Fixing for Team Page](https://github.com/SEG4910-Capstone/ros-workspace/issues/69)
+* [Contact Us Page Refinement](https://github.com/SEG4910-Capstone/ros-workspace/issues/70)
+* [Navigation Bar Glitch](https://github.com/SEG4910-Capstone/ros-workspace/issues/71)
+* [Footer Section Bugs](https://github.com/SEG4910-Capstone/ros-workspace/issues/72)
+
+The code for this component can be located in the following repository: https://github.com/SEG4910-Capstone/website
