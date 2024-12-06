@@ -72,3 +72,86 @@ Following the presentation, the client reviewed the wireframes and provided feed
 These wireframes serve as a foundation for the development process by clearly defining the structure and design of each page. They ensure that the final website meets the client’s expectations while maintaining consistency across all pages. By receiving client approval early in the process, we minimized the risk of misalignment and ensured a smoother development phase. 
 
 This collaborative approach underscores our commitment to delivering a user-centric and visually appealing website that aligns with the uOCAV’s goals.
+
+### Tech Stack Used in Development
+
+The development of the uOttawa Autonomous Vehicles Club (uOCAV) website utilized a modern and robust tech stack. Each tool and technology was selected to ensure that the website is responsive, visually appealing, and easy to maintain.
+
+#### Technologies and Frameworks
+1. **React**  
+   - A JavaScript library for building user interfaces.  
+   - Used to create reusable components and manage the state of the application efficiently.  
+
+2. **React Router**  
+   - A library for routing in React applications.  
+   - Used to handle navigation between different pages of the website, enabling a seamless single-page application experience.
+
+3. **Bootstrap**  
+   - A popular CSS framework for building responsive and mobile-first websites.  
+   - Used to style components and ensure a consistent layout across the website.
+
+4. **React Bootstrap**  
+   - A library that integrates Bootstrap with React.  
+   - Provides pre-built, customizable React components based on Bootstrap for streamlined styling and functionality.
+
+5. **React Icons**  
+   - A library that provides popular icon sets as React components.  
+   - Used to include visually appealing icons from libraries like Font Awesome and Material Design Icons.
+
+6. **CSS (Cascading Style Sheets)**  
+   - Used to style components and layouts.  
+   - Custom CSS files were implemented to override and extend default Bootstrap styles, ensuring the design aligns with the client’s branding.
+
+7. **JavaScript**  
+   - The programming language used to write the React components and handle the logic of the application.  
+
+8. **HTML (HyperText Markup Language)**  
+   - Used to structure the content of the website within React components.
+
+#### Tools and Platforms 
+1. **GitHub**  
+   - A platform for hosting Git repositories.  
+   - Used for collaboration, version control, and tracking issues and progress during development.
+
+
+### Summary of Key Components and Their Roles
+- **React Components**: Used to construct the UI for all pages (e.g., Homepage, Team, Partners, Contact Us).  
+- **React Router**: Facilitates smooth navigation between different pages within the website.  
+- **Bootstrap and React Bootstrap**: Ensure the website is visually appealing and fully responsive across devices.  
+- **React Icons**: Add user-friendly and visually appealing icons to enhance the UI.  
+- **Custom CSS**: Ensures the website has a unique, consistent look and feel that aligns with the client’s branding.
+
+
+### Why This Tech Stack?
+This combination of tools and frameworks provides a solid foundation for building a responsive, interactive, and visually modern website. By leveraging React's component-based architecture, Bootstrap's styling, and Git/GitHub's version control capabilities, we ensured the development process was efficient, and the final product met the client’s expectations.
+
+### Testing Methods
+
+To ensure the uOttawa Autonomous Vehicles Club (uOCAV) website meets the highest standards of functionality, responsiveness, and usability, we implemented a structured and iterative testing process. This process allowed us to address potential issues early and ensure the final product aligned with client expectations.
+
+#### 1. **Iterative Client Presentations**
+Throughout the development process, we presented the website to the client in stages to gather feedback and make adjustments. These presentations were conducted at key milestones, such as:
+
+- **Initial Design and Layout Review**: Demonstrated the wireframes and basic layout to confirm alignment with the client’s branding and vision.  
+- **Component Integration Review**: Showed progress on the development of individual components (e.g., homepage, team page) to validate functionality and styling.  
+- **Final Feature Testing**: Allowed the client to explore a near-complete version of the website and provide feedback on any remaining adjustments.  
+
+This iterative approach ensured continuous client involvement and reduced the likelihood of major revisions late in the process.
+
+#### 2. **Responsive Design Testing**
+Given the importance of accessibility across devices, we tested the website extensively on various screen sizes to ensure proper scaling and responsiveness. This testing included:
+
+- **Desktop**: Ensured optimal performance and layout on standard and widescreen monitors.  
+- **Tablet**: Verified that elements adjusted seamlessly to medium-sized screens.  
+- **Mobile Devices**: Tested on multiple mobile devices with different resolutions to confirm that the design and functionality were preserved on smaller screens.  
+
+Tools like Chrome Developer Tools and BrowserStack were used to simulate different screen sizes and device environments for thorough testing.
+
+#### 3. **Basic User Testing**
+We conducted basic user testing to evaluate the website’s usability and identify areas for improvement. This involved:
+
+- **User Navigation Testing**: Asked test users to navigate through the website, ensuring intuitive design and clear pathways between pages.  
+- **Form Functionality Testing**: Verified that the "Contact Us" form worked as intended, including input validation and successful submission.  
+- **Content Review**: Ensured all text, images, and multimedia elements were correctly displayed and aligned with the client's branding.  
+
+Feedback from these test users helped identify minor adjustments to improve the user experience.
