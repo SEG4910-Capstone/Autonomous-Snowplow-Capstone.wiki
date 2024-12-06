@@ -31,3 +31,44 @@ To achieve the outlined objectives, our team will:
 - Conduct extensive testing to ensure functionality and responsiveness across various devices and browsers.  
 
 This project will not only serve as an opportunity to apply our technical and project management skills but will also help the UOCAV team achieve a professional and future-ready online presence.
+
+### Wireframes for Website Redesign
+
+As part of the website redesign process for the uOttawa Autonomous Vehicles Club (uOCAV), we developed detailed wireframes to serve as a blueprint for the final website. These wireframes outline the structure, layout, and key design elements for each page, ensuring alignment with the client’s vision before moving into the development phase.
+
+#### Link to Wireframes
+The wireframes are hosted on Figma and can be accessed here:  
+[**uOCAV Website Wireframes**](https://www.figma.com/design/cXPjzOUu95xaMMzs46MRWS/uOCAV?node-id=7-1337&node-type=canvas)
+
+#### Pages and Corresponding Wireframes
+Each wireframe corresponds to a specific page on the website:
+
+1. **Homepage**  
+   - Introduces the club with an engaging design, highlighting its mission, achievements, and ongoing projects.  
+   - Features a prominent banner and quick navigation links to essential sections.
+
+2. **Team Page**  
+   - Displays profiles of the different teams, including pictures, and details on their roles within the club. 
+   - Organized to emphasize the club's diverse and skilled members.
+
+3. **Partners Page**  
+   - Highlights the club’s sponsors and collaborators with dedicated sections for logos and partnership descriptions.  
+   - Includes a clean, visually appealing design to showcase the club's network of support.
+
+4. **Documentation Link**  
+   - Directs visitors to technical documentation and resources related to the club’s projects.  
+   - Tailored for users seeking in-depth technical details.
+
+5. **Contact Us Page**  
+   - Provides an accessible way for visitors to connect with the club.  
+   - Includes social media links for easy communication.
+
+#### Client Presentation and Approval
+The wireframes were presented to the uOCAV team during a client meeting. During this presentation, we walked through each page's design and functionality, detailing how the wireframes aligned with the club’s objectives and branding. 
+
+Following the presentation, the client reviewed the wireframes and provided feedback, which we incorporated into the final version. The updated wireframes were subsequently approved for development, marking the transition to the implementation phase.
+
+#### Purpose of Wireframes
+These wireframes serve as a foundation for the development process by clearly defining the structure and design of each page. They ensure that the final website meets the client’s expectations while maintaining consistency across all pages. By receiving client approval early in the process, we minimized the risk of misalignment and ensured a smoother development phase. 
+
+This collaborative approach underscores our commitment to delivering a user-centric and visually appealing website that aligns with the uOCAV’s goals.
