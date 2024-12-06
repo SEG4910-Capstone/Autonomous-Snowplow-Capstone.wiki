@@ -11,10 +11,27 @@
 | Mohanad | <ul><li>Fully integrated and tested Xbox Remote Control with robot simulation and with physical motor control</li><li>Assisted with simulation debugging and collaborated on the development of certain navigation components</li><li>Worked on testing and verifying the revamped club website</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 80-90 hrs  |
 | Sam | <ul><li> Continued working on and debugging virtual simulation testing</li> <li>Collaborated on the migration of the simulation environment and the integration between software-hardware components</li> <li>Assisted with project documentation and issue tracking</li></ul>| ~ 80-90 hrs  |
 
-### Summary of issues you have had to consider and resolve
+## Work Completed to Date
 
-An early issue we had was learning the new tech stack and trying to integrate the tech stack in Mac environments. We were able to resolve this by following hands-on tutorials and reading documentation. We also had to consider the best way to split up the project to ensure we could all simultaneously work on it. We had client meetings that provided insights into the best way to resolve this issue. Throughout the semester, we all encountered roadblocks and reached out to knowledgeable members of the Autonomous Vehicles Team for support. We also spent some time finding useful and relevant tutorials, libraries, and repos to assist us. 
-
+Our team has made significant progress across multiple aspects of the autonomous snowplow project, achieving key milestones in software development, hardware integration, and project deliverables:
+### Main Software Component Milestones
+* **Motor Control:** 
+  * Developed and tested the motor control system, including a ROS2-based driver and hardware interface, with closed-loop feedback to ensure accurate wheel movement.
+* **Remote Control:** 
+  * Configured and verified the Xbox controller for manual vehicle operation, successfully mapping inputs to ROS2 command signals (cmd_vel).
+* **Autonomous Navigation:** 
+  * Enhanced the path-planning algorithm and integrated an RTK GPS solution for precise navigation.
+* **Simulation:** 
+  * Migrated to a new simulation platform due to deprecation, ensuring continued functionality and compatibility with project goals.
+* **Website Revamp:** 
+  * Successfully rebranded and deployed the uOAV Club website at https://www.uocav.ca/, providing an updated and professional online presence.
+### Other Milestones
+* **Testing and Verification**:
+  * Conducted rigorous testing for individual components, including simulation-based movement, hardware communication, website testing, and integration tests for combined functionality.
+* **Hardware-Software Integration:**
+  * Integrated software components with physical hardware, ensuring seamless communication and operation of the autonomous snowplow.
+* **Collaboration and Knowledge Transfer:**
+  * Worked closely within our team and alongside the uOAV Club team throughout the project, ensuring knowledge transfer via tutorials, collaborative work sessions, and extensive documentation on the project's Wiki.
 
 ### Wiki Documents
 Project Architecture
@@ -76,7 +93,8 @@ https://github.com/amaork/libi2c
 
 ### Link to Presentation Slides
 </br>
-https://docs.google.com/presentation/d/1miLY6DKy2OKR2tDbNADWxUNL4dWr-swcTtvBpwnnocQ/edit?usp=sharing
+* [QA Presentation Slides](https://docs.google.com/presentation/d/16A8JkafeccQxYeeMzYlDFbG90tlvFzMcbBCCiJnz_vo/edit?usp=sharing)
+* [Final Presentation Slides](https://docs.google.com/presentation/d/1j21cO0XGJ_2XEZeV6Xa07Qq4olFi9_S-/edit?usp=sharing&ouid=112400382204610215549&rtpof=true&sd=true)
 </br>
 
 ### Relevant Github Links
