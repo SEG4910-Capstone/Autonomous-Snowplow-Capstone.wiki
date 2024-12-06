@@ -1,6 +1,6 @@
 ### Task Overview: Modernizing the uOttawa Autonomous Vehicles Club Website
 
-The uOttawa Autonomous Vehicles Club (UOCAV) has entrusted our team with the task of redesigning and modernizing their official website, currently hosted at [https://www.uocav.ca/](https://www.uocav.ca/). This project is part of our capstone initiative and involves a full-scale overhaul of the existing website to align with the club's vision and current branding.
+The uOttawa Autonomous Vehicles Club (UOCAV) has entrusted our team with the task of redesigning and modernizing their official website, currently hosted at https://uoav.vercel.app/ (will become [https://www.uocav.ca/](https://www.uocav.ca/)). This project is part of our capstone initiative and involves a full-scale overhaul of the existing website to align with the club's vision and current branding.
 
 #### Objectives of the Project
 The primary goals outlined by the client for this website redesign are as follows:
