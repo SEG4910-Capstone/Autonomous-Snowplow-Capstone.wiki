@@ -33,6 +33,21 @@ Our team has made significant progress across multiple aspects of the autonomous
 * **Collaboration and Knowledge Transfer:**
   * Worked closely within our team and alongside the uOAV Club team throughout the project, ensuring knowledge transfer via tutorials, collaborative work sessions, and extensive documentation on the project's Wiki.
 
+## Challenges encountered and resolved
+
+Throughout the development of the autonomous snowplow project, our team faced several technical and logistical challenges. These challenges spanned the software, hardware, and integration domains, providing valuable learning experiences. Below is a summary of the challenges and how they were addressed:
+### 1. Initial Setup and Tool Familiarization
+* _<ins>Challenge:</ins>_ Setting up development environments, especially on macOS systems, and learning to use new technologies like ROS2 presented a steep learning curve in the project’s early stages.
+* _<ins>Resolution:</ins>_ With collaborative troubleshooting and knowledge sharing, we streamlined the environment setup and gained proficiency in the required tools and technologies.
+
+### 2. Portability and Compatibility Issues
+* _<ins>Challenge:</ins>_ When transferring the ROS2 simulation code from a Windows environment to the Jetson Orin (an ARM64 platform), the code became unstable due to incompatible and/or deprecated plugins and software platforms.
+* _<ins>Resolution:</ins>_ We identified the incompatible plugins and platforms and migrated the simulation environment to use alternatives that were compatible with ARM64, ensuring the simulation environment functioned as intended on the Jetson device.
+
+### 3. Hardware Dependencies and Integration
+* _<ins>Challenge:</ins>_ As this project is part of a large system that depends on not just software, the full integration testing of the physical snowplow was not feasible within the timeline of our capstone. This is due to our team and the club facing hardware delays, which was a known risk from the beginning of this capstone project.   
+* _<ins>Resolution:</ins>_ To mitigate this, we continuously tested individual hardware units and conducted extensive testing in a simulated environment to ensure system readiness for future physical testing. The goal has been to ensure seamless integration between the components and the full physical system once it is ready for testing.
+
 ### Wiki Documents
 Project Architecture
 <br/>
