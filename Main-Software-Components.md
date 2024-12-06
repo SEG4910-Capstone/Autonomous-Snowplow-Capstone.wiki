@@ -1,10 +1,13 @@
 # 1. Motor Control
 [Motor controller repository](https://github.com/SEG4910-Capstone/motor-controller) <br>
+[Motor Control Development Documentation](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Motor-Control-Development-Documentation)<br>
 This component revolved around developing a custom hardware interface for the HDC2460 motor controller. It's purpose is to translate commands from ros2_control into a format that the motor controller understands, which in this case is through serial communication.
 
 The following are the relevant GitHub issues that were used to track the completion of this task:
 * [Write a driver for the HDC2460](https://github.com/SEG4910-Capstone/ros-workspace/issues/28)
 * [Hardware interface/driver for HDC2460](https://github.com/SEG4910-Capstone/ros-workspace/issues/20)
+
+Further documentation regarding the motor control development its implementation can be found here: [Motor Control Development Documentation](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Motor-Control-Development-Documentation)
 
 The code for this component can be located in the following repository: https://github.com/SEG4910-Capstone/motor-controller
 
