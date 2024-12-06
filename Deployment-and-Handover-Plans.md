@@ -10,7 +10,7 @@ These components are detailed in the [Main Software Components Page](https://git
 
 All components have been developed and tested within the uOAV club's development environment. The code in our GitHub repository is fully compatible with the club’s hardware and can be directly executed without additional deployment steps.
 ## 1.2 New UOAV Club Website
-The updated uOAV Club website has been successfully deployed and is live at: https://www.uocav.ca/.
+The updated uOAV Club website has been successfully deployed and is live at: https://uoav.vercel.app/ (will become https://www.uocav.ca/).
 
 # 2. Handover Plans
 To ensure a smooth transition and continuity for future development of the autonomous snowplow vehicle:
