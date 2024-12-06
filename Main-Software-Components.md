@@ -64,4 +64,6 @@ The following are the relevant GitHub issues that were used to track the complet
 * [Navigation Bar Glitch](https://github.com/SEG4910-Capstone/ros-workspace/issues/71)
 * [Footer Section Bugs](https://github.com/SEG4910-Capstone/ros-workspace/issues/72)
 
+Further documentation regarding the website development and requirements can be found here: [Website Development Documentation](https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Website-Development-Documentation)
+
 The code for this component can be located in the following repository: https://github.com/SEG4910-Capstone/website
