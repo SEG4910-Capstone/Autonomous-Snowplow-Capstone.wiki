@@ -69,15 +69,39 @@ Project Requirements
 https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Requirements
 <br/>
 
+Deployment and Handover Plans
+<br/>
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Deployment-and-Handover-Plans
+<br/>
+
+Final Achievements and Lessons Learned
+<br/>
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Final-Achievements-and-Lessons-Learned
+<br/>
+
+Summary for 1st Semester
+<br/>
+https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Summary-for-1st-Semester
+<br/>
+
 Meeting Note Links
+<br/>
+_<ins>1st Semester:</ins>_
 <br/>
 Meeting 1 - https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%231-Minutes
 <br/>
-Meeting 2 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%232-Minutes
+Meeting 2 - https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%232-Minutes
 <br/>
-Meeting 3 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%233-Minutes
+Meeting 3 - https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%233-Minutes
 <br/>
-Meeting 4 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%234-Minutes
+Meeting 4 - https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%234-Minutes
+<br/>
+_<ins>2nd Semester:</ins>_
+<br/>
+Meeting 5 -https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%235-Minutes-%E2%80%90-2nd-Semester
+<br/>
+Meeting 6 - https://github.com/SEG4910-Capstone/Autonomous-Snowplow-Capstone/wiki/Meeting-%236-Minutes
+<br/>
 
 LIDAR Documents
 <br/>
@@ -107,7 +131,6 @@ https://github.com/amaork/libi2c
 <br/>
 
 ### Link to Presentation Slides
-</br>
 * [QA Presentation Slides](https://docs.google.com/presentation/d/16A8JkafeccQxYeeMzYlDFbG90tlvFzMcbBCCiJnz_vo/edit?usp=sharing)
 * [Final Presentation Slides](https://docs.google.com/presentation/d/1j21cO0XGJ_2XEZeV6Xa07Qq4olFi9_S-/edit?usp=sharing&ouid=112400382204610215549&rtpof=true&sd=true)
 </br>
@@ -148,13 +171,20 @@ Website GitHub link:
 https://github.com/SEG4910-Capstone/website
 <br/>
 
-### Have you achieved what you planned for the first semester?
-<br/> 
+## Updates From Original Proposal
+Our project has closely adhered to the goals and scope outlined in the original proposal. We successfully accomplished all the objectives we set out to achieve, including the development and integration of various software components for the autonomous snowplow vehicle.
 
-We were able to achieve the majority of the tasks that we had planned to accomplish for this first semester. Most of our members had a very limited understanding of the tech stack required for this project, such as using ROS/NAV2, and as anticipated, we spent the first few weeks of the semester reading through various documentation and completing different tutorials. 
-<br/> 
-After we had developed an appropriate knowledge base, we were able to proceed and complete most of the tasks we had outlined at the beginning of the semester, such as creating a driver to act as a hardware interface for the motor controller, that is able to translate commands inputted to a computer into a serial format that the motor can understand. This semester we have also created simulations that are able to detect objects with decision trees, as well as handled reading inputs from an Xbox controller that can be used to control the snowplow.
+### Key Achievements from Proposal
+* _<ins>Focus on Autonomy:</ins>_ Developed software components for object detection, localization, mapping, path planning, and behavior trees, leveraging ROS2 to enable the vehicle's autonomous capabilities.
+* _<ins>Software-Hardware Communication:</ins>_ Designed and implemented robust drivers to facilitate seamless communication between the software and hardware components.
+* _<ins>Remote Control Implementation:</ins>_ Configured an Xbox controller to manually operate the vehicle by translating input signals into command signals (cmd_vel) for the ROS2 control interface, validated through simulation and physical testing with motor control.
+* _<ins>Revampled uOAV Club Website:</ins>_ Successfully redesigned and deployed the uOAV Club website to enhance the team’s online presence and improve usability. This task was not part of the initial proposal but was added during the second semester and completed as part of our extended contributions. 
+* _<ins>Collaboration with the uOAV Team:</ins>_ Worked closely with the UOttawa Autonomous Vehicle Team to adapt to evolving requirements and ensure alignment with the larger system goals.
 
-### What is your plan for the handoff?
-<br/> 
-Now that we have developed several of the components independently, our main focus for next semester is to bring everything we have developed together, into one single refined product. Our client had also requested that we update their club website, which will be an additional task that we will undertake for the next semester.
+
+While we have achieved all our proposed objectives, one aspect remains pending: full integration testing with the physical snowplow system.
+* As noted in the original proposal, this limitation arises due to hardware dependencies and the parallel development of electrical and mechanical components by the uOAV team.
+* To address this, we focused on thorough testing of individual hardware units and software components in a simulated environment, ensuring their readiness for eventual integration.
+
+### Final Assessment
+The project has met or exceeded the expectations set in the original proposal, achieving significant milestones in autonomy, hardware-software integration, remote control implementation, and collaboration. Additionally, we successfully delivered a rebranded website, further supporting the uOAV team’s outreach efforts. Any outstanding testing is consistent with the scope and disclaimers initially outlined.
