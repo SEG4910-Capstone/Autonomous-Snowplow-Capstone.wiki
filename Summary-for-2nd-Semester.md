@@ -4,12 +4,12 @@
 
 | Team Member   | Contributions | Estimated Time Spent |
 | ------------- | ------------- | -------------------- |
-| Azan  | <ul><li></li>  | ~ 60-70 hrs  |
-| Deb  | <ul><li></li>   | ~60-70hrs  |
-| Harieshan | <ul><li></li> | ~ 60-70 hrs  |
-| Joon | <ul><li></li></ul>  | ~ 60-70 hrs  |
-| Mohanad | <ul><li></li></ul> | ~ 60-70 hrs  |
-| Sam | <ul><li> </li>  </ul>| ~ 60-70 hrs  |
+| Azan  | <ul><li>Collaborated on the design, development and implementation of the revamped uOAV club website</li><li>Worked on testing and verifying website functionality, and fixing bugs or visual issues to enhance user experience</li><li>Assisted in project documentation and management</li></ul>  | ~ 80-90 hrs  |
+| Deb  | <ul><li>Collaborated on the design, development and implementation of the revamped uOAV club website</li> <li>Assisted with website testing and bug fixing</li><li>Assisted in business analysis documentation and meeting management</li></ul>  | ~ 70-80hrs  |
+| Harieshan | <ul><li>Implemented close loop feedback for accurate wheel movement for motor control</li><li>Assisted with integration testing between motor control and other software components</li><li>Assisted in project documentation and management</li> </ul>| ~ 80-90 hrs  |
+| Joon | <ul><li>Continued implementing and debugging Nav2 functionalities (Path planning, BT, SLAM)</li><li>Worked on migrating simulation environment due compatibility issues with hardware</li><li>Worked on integration testing between various software and hardware components</li><li>Assisted with project documentation and issue tracking</li><li>Researched and held tutorial session for ROS development</li></ul>  | ~ 100-120 hrs  |
+| Mohanad | <ul><li>Fully integrated and tested Xbox Remote Control with robot simulation and with physical motor control</li><li>Assisted with simulation debugging and collaborated on the development of certain navigation components</li><li>Worked on testing and verifying the revamped club website</li><li>Assisted with project documentation and issue tracking</li></ul> | ~ 80-90 hrs  |
+| Sam | <ul><li> Continued working on and debugging virtual simulation testing</li> <li>Collaborated on the migration of the simulation environment and the integration between software-hardware components</li> <li>Assisted with project documentation and issue tracking</li></ul>| ~ 80-90 hrs  |
 
 ### Summary of issues you have had to consider and resolve
 
